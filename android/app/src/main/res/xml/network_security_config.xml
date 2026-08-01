@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The server is a plain-HTTP service on your own network, and its address is
+  whatever you type at pairing time, so cleartext has to be permitted.
+
+  There is no way to scope this to private ranges: <domain> entries are
+  hostnames, not CIDR blocks. Listing 192.168.0.0 would match that one host and
+  nothing else - it would read as a restriction while being none, which is
+  worse than not pretending.
+
+  So it is permitted broadly, and honestly. The app only ever talks to the
+  address you paired with, and the token is required on every request. If you
+  put the server behind https, nothing here needs to change.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

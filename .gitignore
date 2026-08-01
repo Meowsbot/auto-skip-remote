@@ -1,0 +1,13 @@
+server/data/
+node_modules/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+build/
+.gradle/
+local.properties
+*.apk
+DerivedData/

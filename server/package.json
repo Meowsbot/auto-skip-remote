@@ -1,0 +1,18 @@
+{
+  "name": "auto-skip-remote-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local control server: phones send commands, the Auto Skip browser extension carries them out.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "local": "node server.js --local",
+    "test": "node test/selftest.js",
+    "rotate-token": "node rotate-token.js"
+  },
+  "dependencies": {}
+}
